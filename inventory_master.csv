@@ -1,0 +1,101 @@
+ProductID,ProductName,Category,Subcategory,UnitPrice,CostPrice,ReorderPoint,SecurityStock,SupplierID,SupplierName,WarehouseLocation,LeadTimeDays,ProductStatus
+PROD-0001,Wireless Laptop Pro,Electronics,Laptops,293.15,14.05,32,11,SUPP-001,Supplier 1,Zone-A-1,19,Active
+PROD-0002,Smartphone X12,Clothing,Women,309.36,223.91,20,17,SUPP-002,Supplier 2,Zone-B-2,5,Active
+PROD-0003,Tablet Air 10,Home and Kitchen,Decor,110.11,130.3,16,10,SUPP-003,Supplier 3,Zone-C-3,17,Active
+PROD-0004,USB-C Adapter,Sports,Water Sports,252.05,61.35,53,29,SUPP-004,Supplier 4,Zone-D-4,5,Active
+PROD-0005,Action Camera 4K,Books,Magazines,365.53,176.95,37,9,SUPP-005,Supplier 5,Zone-E-5,24,Active
+PROD-0006,Men's Cotton Shirt,Toys,Educational,161.42,30.44,21,30,SUPP-006,Supplier 6,Zone-A-6,17,Active
+PROD-0007,Women's Denim Jeans,Electronics,Phones,366.1,184.6,49,34,SUPP-007,Supplier 7,Zone-B-7,12,Active
+PROD-0008,Kids Sneakers,Clothing,Kids,255.14,208.72,55,30,SUPP-008,Supplier 8,Zone-C-8,16,Active
+PROD-0009,Running Shoes Pro,Home and Kitchen,Storage,321.49,19.09,29,13,SUPP-009,Supplier 9,Zone-D-1,6,Active
+PROD-0010,Wrist Watch Classic,Sports,Cycling,116.26,32.44,33,24,SUPP-010,Supplier 10,Zone-E-2,12,Active
+PROD-0011,Office Desk Chair,Books,Fiction,176.03,58.7,32,33,SUPP-011,Supplier 11,Zone-A-3,17,Active
+PROD-0012,Stainless Cookware Set,Toys,Action Figures,279.97,49.42,62,9,SUPP-012,Supplier 12,Zone-B-4,12,Active
+PROD-0013,Wall Art Modern,Electronics,Tablets,445.44,162.88,51,25,SUPP-013,Supplier 13,Zone-C-5,21,Active
+PROD-0014,Plastic Storage Box,Clothing,Shoes,352.56,63.43,17,14,SUPP-014,Supplier 14,Zone-D-6,10,Active
+PROD-0015,Vacuum Cleaner Pro,Home and Kitchen,Cleaning,106.78,236.18,71,14,SUPP-015,Supplier 15,Zone-E-7,18,Active
+PROD-0016,Yoga Mat Premium,Sports,Fitness,187.1,229.32,44,12,SUPP-001,Supplier 1,Zone-A-8,9,Active
+PROD-0017,Tennis Racket Pro,Books,Non-fiction,259.2,71.58,52,31,SUPP-002,Supplier 2,Zone-B-1,12,Active
+PROD-0018,Basketball Official,Toys,Games,110.4,249.4,48,7,SUPP-003,Supplier 3,Zone-C-2,5,Active
+PROD-0019,Swimming Goggles,Electronics,Accessories,62.7,159.84,66,17,SUPP-004,Supplier 4,Zone-D-3,6,Active
+PROD-0020,Mountain Bike 27,Clothing,Accessories,181.0,249.06,49,34,SUPP-005,Supplier 5,Zone-E-4,22,Active
+PROD-0021,Mystery Novel Best,Home and Kitchen,Furniture,19.99,182.41,59,21,SUPP-006,Supplier 6,Zone-A-5,10,Active
+PROD-0022,Business Strategy Book,Sports,Outdoor,293.82,35.0,43,18,SUPP-007,Supplier 7,Zone-B-6,24,Active
+PROD-0023,Math Textbook 10th,Books,Educational,396.0,71.74,47,10,SUPP-008,Supplier 8,Zone-C-7,23,Active
+PROD-0024,Superhero Comic Set,Toys,Plush,393.68,80.22,56,23,SUPP-009,Supplier 9,Zone-D-8,8,Active
+PROD-0025,Weekly Magazine,Electronics,Cameras,346.69,138.53,65,20,SUPP-010,Supplier 10,Zone-E-1,5,Active
+PROD-0026,Learning Puzzle Kit,Clothing,Men,156.01,12.71,75,31,SUPP-011,Supplier 11,Zone-A-2,21,Active
+PROD-0027,Hero Action Figure,Home and Kitchen,Cookware,148.77,22.02,72,33,SUPP-012,Supplier 12,Zone-B-3,6,Active
+PROD-0028,Chess Board Classic,Sports,Team Sports,226.41,24.75,64,27,SUPP-013,Supplier 13,Zone-C-4,7,Active
+PROD-0029,Soft Teddy Bear,Books,Comics,221.75,141.05,32,31,SUPP-014,Supplier 14,Zone-D-5,13,Active
+PROD-0030,Outdoor Slingshot,Toys,Outdoor,107.13,138.51,62,11,SUPP-015,Supplier 15,Zone-E-6,11,Active
+PROD-0031,Electronics Item 31,Electronics,Laptops,447.89,165.27,43,20,SUPP-001,Supplier 1,Zone-A-7,7,Active
+PROD-0032,Clothing Item 32,Clothing,Women,112.74,89.82,53,11,SUPP-002,Supplier 2,Zone-B-8,9,Active
+PROD-0033,Home and Kitchen Item 33,Home and Kitchen,Decor,45.88,160.73,29,32,SUPP-003,Supplier 3,Zone-C-1,22,Active
+PROD-0034,Sports Item 34,Sports,Water Sports,45.82,65.6,58,11,SUPP-004,Supplier 4,Zone-D-2,7,Active
+PROD-0035,Books Item 35,Books,Magazines,421.95,146.19,45,28,SUPP-005,Supplier 5,Zone-E-3,21,Active
+PROD-0036,Toys Item 36,Toys,Educational,97.83,31.46,43,17,SUPP-006,Supplier 6,Zone-A-4,14,Active
+PROD-0037,Electronics Item 37,Electronics,Phones,332.15,170.95,78,7,SUPP-007,Supplier 7,Zone-B-5,13,Active
+PROD-0038,Clothing Item 38,Clothing,Kids,162.6,216.52,31,10,SUPP-008,Supplier 8,Zone-C-6,13,Active
+PROD-0039,Home and Kitchen Item 39,Home and Kitchen,Storage,198.52,75.41,31,32,SUPP-009,Supplier 9,Zone-D-7,13,Active
+PROD-0040,Sports Item 40,Sports,Cycling,389.69,141.18,18,34,SUPP-010,Supplier 10,Zone-E-8,21,Active
+PROD-0041,Books Item 41,Books,Fiction,436.51,232.18,70,9,SUPP-011,Supplier 11,Zone-A-1,14,Active
+PROD-0042,Toys Item 42,Toys,Action Figures,107.98,105.05,18,16,SUPP-012,Supplier 12,Zone-B-2,24,Active
+PROD-0043,Electronics Item 43,Electronics,Tablets,130.36,197.75,44,17,SUPP-013,Supplier 13,Zone-C-3,24,Active
+PROD-0044,Clothing Item 44,Clothing,Shoes,448.01,142.5,61,9,SUPP-014,Supplier 14,Zone-D-4,10,Active
+PROD-0045,Home and Kitchen Item 45,Home and Kitchen,Cleaning,436.39,148.16,50,27,SUPP-015,Supplier 15,Zone-E-5,6,Active
+PROD-0046,Sports Item 46,Sports,Fitness,269.12,129.69,70,9,SUPP-001,Supplier 1,Zone-A-6,24,Active
+PROD-0047,Books Item 47,Books,Non-fiction,49.85,52.97,53,25,SUPP-002,Supplier 2,Zone-B-7,9,Active
+PROD-0048,Toys Item 48,Toys,Games,67.15,223.45,31,22,SUPP-003,Supplier 3,Zone-C-8,17,Active
+PROD-0049,Electronics Item 49,Electronics,Accessories,197.36,149.25,48,33,SUPP-004,Supplier 4,Zone-D-1,9,Active
+PROD-0050,Clothing Item 50,Clothing,Accessories,326.54,65.76,40,25,SUPP-005,Supplier 5,Zone-E-2,10,Active
+PROD-0051,Home and Kitchen Item 51,Home and Kitchen,Furniture,152.54,189.95,19,18,SUPP-006,Supplier 6,Zone-A-3,24,Active
+PROD-0052,Sports Item 52,Sports,Outdoor,448.3,25.73,28,12,SUPP-007,Supplier 7,Zone-B-4,23,Active
+PROD-0053,Books Item 53,Books,Educational,398.18,220.78,39,9,SUPP-008,Supplier 8,Zone-C-5,21,Active
+PROD-0054,Toys Item 54,Toys,Plush,321.04,156.03,79,24,SUPP-009,Supplier 9,Zone-D-6,5,Active
+PROD-0055,Electronics Item 55,Electronics,Cameras,370.44,80.45,58,33,SUPP-010,Supplier 10,Zone-E-7,7,Active
+PROD-0056,Clothing Item 56,Clothing,Men,65.21,33.9,50,13,SUPP-011,Supplier 11,Zone-A-8,17,Active
+PROD-0057,Home and Kitchen Item 57,Home and Kitchen,Cookware,327.16,57.27,56,12,SUPP-012,Supplier 12,Zone-B-1,14,Active
+PROD-0058,Sports Item 58,Sports,Team Sports,408.82,212.76,20,17,SUPP-013,Supplier 13,Zone-C-2,10,Active
+PROD-0059,Books Item 59,Books,Comics,16.54,194.61,56,12,SUPP-014,Supplier 14,Zone-D-3,19,Active
+PROD-0060,Toys Item 60,Toys,Outdoor,254.98,111.5,15,7,SUPP-015,Supplier 15,Zone-E-4,22,Active
+PROD-0061,Electronics Item 61,Electronics,Laptops,408.21,140.03,69,22,SUPP-001,Supplier 1,Zone-A-5,7,Active
+PROD-0062,Clothing Item 62,Clothing,Women,70.44,82.6,73,28,SUPP-002,Supplier 2,Zone-B-6,22,Active
+PROD-0063,Home and Kitchen Item 63,Home and Kitchen,Decor,406.03,58.84,31,8,SUPP-003,Supplier 3,Zone-C-7,20,Active
+PROD-0064,Sports Item 64,Sports,Water Sports,399.6,106.34,55,9,SUPP-004,Supplier 4,Zone-D-8,23,Active
+PROD-0065,Books Item 65,Books,Magazines,391.1,244.24,67,31,SUPP-005,Supplier 5,Zone-E-1,5,Active
+PROD-0066,Toys Item 66,Toys,Educational,335.41,88.39,75,29,SUPP-006,Supplier 6,Zone-A-2,22,Active
+PROD-0067,Electronics Item 67,Electronics,Phones,367.68,72.57,66,8,SUPP-007,Supplier 7,Zone-B-3,22,Active
+PROD-0068,Clothing Item 68,Clothing,Kids,388.49,61.83,68,18,SUPP-008,Supplier 8,Zone-C-4,11,Active
+PROD-0069,Home and Kitchen Item 69,Home and Kitchen,Storage,360.98,63.08,16,10,SUPP-009,Supplier 9,Zone-D-5,11,Active
+PROD-0070,Sports Item 70,Sports,Cycling,390.99,241.99,33,24,SUPP-010,Supplier 10,Zone-E-6,12,Active
+PROD-0071,Books Item 71,Books,Fiction,441.8,137.76,76,8,SUPP-011,Supplier 11,Zone-A-7,24,Active
+PROD-0072,Toys Item 72,Toys,Action Figures,92.68,240.93,32,8,SUPP-012,Supplier 12,Zone-B-8,13,Active
+PROD-0073,Electronics Item 73,Electronics,Tablets,331.92,83.91,54,20,SUPP-013,Supplier 13,Zone-C-1,12,Active
+PROD-0074,Clothing Item 74,Clothing,Shoes,265.82,69.64,61,5,SUPP-014,Supplier 14,Zone-D-2,23,Active
+PROD-0075,Home and Kitchen Item 75,Home and Kitchen,Cleaning,249.23,182.1,63,25,SUPP-015,Supplier 15,Zone-E-3,12,Active
+PROD-0076,Sports Item 76,Sports,Fitness,45.44,168.75,36,14,SUPP-001,Supplier 1,Zone-A-4,21,Active
+PROD-0077,Books Item 77,Books,Non-fiction,328.09,80.68,35,17,SUPP-002,Supplier 2,Zone-B-5,13,Active
+PROD-0078,Toys Item 78,Toys,Games,143.61,38.8,42,33,SUPP-003,Supplier 3,Zone-C-6,18,Active
+PROD-0079,Electronics Item 79,Electronics,Accessories,407.72,156.95,34,21,SUPP-004,Supplier 4,Zone-D-7,5,Active
+PROD-0080,Clothing Item 80,Clothing,Accessories,139.81,112.03,52,24,SUPP-005,Supplier 5,Zone-E-8,14,Active
+PROD-0081,Home and Kitchen Item 81,Home and Kitchen,Furniture,207.34,59.72,45,32,SUPP-006,Supplier 6,Zone-A-1,20,Active
+PROD-0082,Sports Item 82,Sports,Outdoor,88.82,28.52,48,23,SUPP-007,Supplier 7,Zone-B-2,11,Active
+PROD-0083,Books Item 83,Books,Educational,371.01,189.78,58,11,SUPP-008,Supplier 8,Zone-C-3,8,Active
+PROD-0084,Toys Item 84,Toys,Plush,25.63,67.25,45,30,SUPP-009,Supplier 9,Zone-D-4,6,Active
+PROD-0085,Electronics Item 85,Electronics,Cameras,195.28,160.4,27,25,SUPP-010,Supplier 10,Zone-E-5,14,Active
+PROD-0086,Clothing Item 86,Clothing,Men,121.13,166.77,15,27,SUPP-011,Supplier 11,Zone-A-6,20,Discontinued
+PROD-0087,Home and Kitchen Item 87,Home and Kitchen,Cookware,61.37,110.89,26,33,SUPP-012,Supplier 12,Zone-B-7,15,Discontinued
+PROD-0088,Sports Item 88,Sports,Team Sports,36.84,68.31,70,18,SUPP-013,Supplier 13,Zone-C-8,21,Discontinued
+PROD-0089,Books Item 89,Books,Comics,305.4,247.07,53,33,SUPP-014,Supplier 14,Zone-D-1,22,Discontinued
+PROD-0090,Toys Item 90,Toys,Outdoor,281.5,182.06,47,29,SUPP-015,Supplier 15,Zone-E-2,15,Discontinued
+PROD-0091,Electronics Item 91,Electronics,Laptops,405.29,187.96,45,12,SUPP-001,Supplier 1,Zone-A-3,9,Discontinued
+PROD-0092,Clothing Item 92,Clothing,Women,292.38,193.33,48,23,SUPP-002,Supplier 2,Zone-B-4,10,Discontinued
+PROD-0093,Home and Kitchen Item 93,Home and Kitchen,Decor,48.71,77.15,32,14,SUPP-003,Supplier 3,Zone-C-5,15,Discontinued
+PROD-0094,Sports Item 94,Sports,Water Sports,75.19,63.97,60,26,SUPP-004,Supplier 4,Zone-D-6,6,Discontinued
+PROD-0095,Books Item 95,Books,Magazines,192.31,139.31,42,11,SUPP-005,Supplier 5,Zone-E-7,13,Discontinued
+PROD-0096,Toys Item 96,Toys,Educational,408.6,149.35,60,30,SUPP-006,Supplier 6,Zone-A-8,20,Discontinued
+PROD-0097,Electronics Item 97,Electronics,Phones,180.47,9.43,37,27,SUPP-007,Supplier 7,Zone-B-1,22,Discontinued
+PROD-0098,Clothing Item 98,Clothing,Kids,429.74,109.4,63,21,SUPP-008,Supplier 8,Zone-C-2,17,Discontinued
+PROD-0099,Home and Kitchen Item 99,Home and Kitchen,Storage,110.93,61.1,43,5,SUPP-009,Supplier 9,Zone-D-3,11,Discontinued
+PROD-0100,Sports Item 100,Sports,Cycling,310.43,105.84,25,19,SUPP-010,Supplier 10,Zone-E-4,7,Discontinued
